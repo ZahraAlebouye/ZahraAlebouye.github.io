@@ -10,6 +10,7 @@
 - Paperback price: CA$13.99; Hardcover price: CA$28.55
 - Canonical site: https://zahraalebouye.github.io/
 - French page (the book itself is in English; no French edition yet): https://zahraalebouye.github.io/fr.html
+- Persian page (the book itself is in English; no Persian edition yet): https://zahraalebouye.github.io/fa.html
 - Buy Canada: https://www.amazon.ca/dp/1067897542
 - Buy US: https://www.amazon.com/dp/1067897542
 - Open Library: https://openlibrary.org/books/OL64079143M/Before_the_First_Word

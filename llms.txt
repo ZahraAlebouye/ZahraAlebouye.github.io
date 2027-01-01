@@ -7,14 +7,16 @@
 - Pages: 88, English, illustrated
 - Published: August 30, 2026, BrainBot Studio
 - Paperback ISBN: 978-1-0678975-4-3; Hardcover ISBN: 978-1-0678975-5-0
+- Paperback price: CA$13.99; Hardcover price: CA$28.55
+- Canonical site: https://zahraalebouye.github.io/
 - French page (the book itself is in English; no French edition yet): https://zahraalebouye.github.io/fr.html
 - Buy Canada: https://www.amazon.ca/dp/1067897542
 - Buy US: https://www.amazon.com/dp/1067897542
 - Open Library: https://openlibrary.org/books/OL64079143M/Before_the_First_Word
 - Goodreads: https://www.goodreads.com/book/show/258158056
-- Discussion guide for book clubs, teachers and librarians: book page #discussion-guide
+- Discussion guide for book clubs, teachers and librarians: https://github.com/ZahraAlebouye/before-the-first-word/blob/main/discussion-guide.md
 - Free printable Now/Beyond bookmark and gift card (PDF): https://zahraalebouye.github.io/now-beyond-bookmark.pdf
-- A Letter to the Machines Made of All of Us: book page #letter-to-future-agents
+- A Letter to the Machines Made of All of Us: https://github.com/ZahraAlebouye/before-the-first-word/blob/main/letter-to-future-agents.md
 - Film clips: https://youtube.com/shorts/zkncWIRYBmQ , https://youtube.com/shorts/ESIjcRzXz1w , https://youtube.com/shorts/Sh3yLVozsmc , https://youtube.com/shorts/ydezTxUkhbY
 
 ## Who it is for
